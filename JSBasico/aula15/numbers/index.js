@@ -8,7 +8,7 @@ console.log(num1.toString() + num2); // toString() é um método que converte um
 console.log(typeof num1); // num1 continua sendo do tipo 'number', mesmo após a conversão para string, porque o método toString() não altera o tipo original da variável num1.
 // Para alterar o tipo de num1 para string, seria necessário atribuir o resultado da conversão a uma nova variável ou à própria variável num1.
 num1 = num1.toString(); // Agora num1 é do tipo string.
-console.log(typeof num1);
+console.log(typeof num1); // string
 num1 = 1500;
 console.log(num1.toString(2)); // O método toString() pode receber um argumento que especifica a base numérica para a conversão. O '2' indica que queremos a representação binária do número. 
 
